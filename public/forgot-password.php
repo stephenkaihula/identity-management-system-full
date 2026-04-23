@@ -1,0 +1,1 @@
+<?php echo 'Forgot password flow starter page';

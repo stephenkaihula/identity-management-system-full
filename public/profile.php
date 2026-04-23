@@ -1,0 +1,1 @@
+<?php echo 'Profile starter page';
